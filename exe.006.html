@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro exercício</title>
+    <style>
+         body{
+            background-color: blue;
+            color: white;
+            font: normal 18pt arial;
+        }
+    </style>
+</head>
+<body>
+    <!-- A missão
+     1.Seleciona o título através do seu ID
+     2.Seleciona o parágrafo
+     3.Quando clicares no botão, altera o título para "DOM com JavaScript
+     4.Altera o paragrafo para "Estou a dominar a manipulação de elementos HTML!"
+     Desafio extra: Altera também a cor do título para azul. 
+    -->
+    <h1 id="titulo">Olá,mundo!</h1>
+    <p id="mensagem">Estou a aprender JavaScript.</p>
+    <BUtton id="botao">Alterar conteúdo</BUtton>
+   
+   <script>
+     var titulo = document.getElementById("titulo")
+     var mensagem =document.getElementById("mensagem")
+     var botao = document.getElementById("botao")
+     botao.addEventListener("click", function(){
+        titulo.textContent= "DOM com JavaScript"
+        mensagem.textContent = "Estou a dominar manipulação de elementos HTML!"
+        titulo.style.color = "red"
+     })
+    </script>
+</body>
+</html>
