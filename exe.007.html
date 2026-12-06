@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contador</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #222;
+    margin-bottom: 25px;
+}
+
+#valor {
+    font-size: 60px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: scale(1.03);
+}
+
+    </style>
+</head>
+<body>
+    <h1>Contador: <span id="valor">0</span></h1>
+    <button id="aumentar">Aumentar</button>
+    <button id="diminuir">Diminuir</button>
+    <button id="reiniciar">Reiniciar</button>
+
+    <script>
+        var contador = 0
+        var valor = document.getElementById("valor")
+        var btnAumentar = document.getElementById("aumentar")
+        var btnDiminuir = document.getElementById("diminuir")
+        var btnReiniciar = document.getElementById("reiniciar")
+        function atualizarContador(){
+            valor.textContent=contador
+        }
+        btnAumentar.addEventListener("click", function(){
+            contador++
+            atualizarContador()
+        })
+        btnDiminuir.addEventListener("click", function (){
+            if(contador >0){
+                contador--
+                atualizarContador()
+            }
+        })
+        btnReiniciar.addEventListener("click",function(){
+            contador = 0
+            atualizarContador
+        })
+    </script>
+</body>
+</html>
